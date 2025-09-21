@@ -1,0 +1,6 @@
+# TwitterAPI.io Configuration
+# Get your API key from https://twitterapi.io
+TWITTERAPI_IO_KEY=your_api_key_here
+
+# Optional: Set to False to use web scraping instead of API
+USE_API_PREFERRED=True

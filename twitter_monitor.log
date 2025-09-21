@@ -1,0 +1,83 @@
+2025-09-20 16:29:00,577 - INFO - Initializing with web scraping client
+2025-09-20 16:29:00,577 - INFO - Monitoring account: elonmusk
+2025-09-20 16:29:03,404 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 16:29:40,703 - INFO - Initializing with web scraping client
+2025-09-20 16:29:40,703 - INFO - Starting monitoring run for 5 accounts
+2025-09-20 16:29:40,703 - INFO - Monitoring account: elonmusk
+2025-09-20 16:29:43,536 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 16:29:45,537 - INFO - Monitoring account: sundarpichai
+2025-09-20 16:30:54,916 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 16:30:54,917 - INFO - Starting monitoring run for 5 accounts
+2025-09-20 16:30:54,918 - INFO - Monitoring account: elonmusk
+2025-09-20 16:30:58,787 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 16:33:38,660 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 16:33:38,661 - INFO - Starting monitoring run for 5 accounts
+2025-09-20 16:33:38,661 - INFO - Monitoring account: elonmusk
+2025-09-20 16:33:42,365 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 17:01:58,446 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:01:58,447 - INFO - Starting monitoring run for 5 accounts
+2025-09-20 17:01:58,447 - INFO - Monitoring account: elonmusk
+2025-09-20 17:02:02,251 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 17:03:05,777 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:03:05,778 - INFO - Starting monitoring run for 5 accounts
+2025-09-20 17:03:05,778 - INFO - Monitoring account: elonmusk
+2025-09-20 17:03:10,629 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 17:03:12,630 - INFO - Monitoring account: sundarpichai
+2025-09-20 17:03:15,926 - INFO - Successfully monitored sundarpichai: 0 tweets
+2025-09-20 17:03:17,927 - INFO - Monitoring account: tim_cook
+2025-09-20 17:03:21,911 - INFO - Successfully monitored tim_cook: 0 tweets
+2025-09-20 17:03:23,911 - INFO - Monitoring account: satyanadella
+2025-09-20 17:04:17,158 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:04:17,159 - INFO - Monitoring account: elonmusk
+2025-09-20 17:04:22,029 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 17:05:09,850 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:05:09,851 - INFO - Monitoring account: elonmusk
+2025-09-20 17:05:14,631 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 17:05:35,144 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:05:35,144 - INFO - Monitoring account: elonmusk
+2025-09-20 17:05:39,906 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 17:06:25,746 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:06:25,747 - INFO - Monitoring account: elonmusk
+2025-09-20 17:06:28,483 - INFO - Successfully monitored elonmusk: 20 tweets
+2025-09-20 17:07:09,540 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:07:09,541 - INFO - Running outlier analysis for last 7 days
+2025-09-20 17:07:09,569 - ERROR - Exception in outlier analysis: Can only use .dt accessor with datetimelike values
+2025-09-20 17:07:09,572 - ERROR - Error in main: Can only use .dt accessor with datetimelike values
+2025-09-20 17:07:19,083 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:07:19,084 - INFO - Running outlier analysis for last 7 days
+2025-09-20 17:07:19,088 - ERROR - Exception in outlier analysis: Can only use .dt accessor with datetimelike values
+2025-09-20 17:07:19,091 - ERROR - Error in main: Can only use .dt accessor with datetimelike values
+2025-09-20 17:08:34,246 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:08:34,247 - INFO - Starting monitoring run for 5 accounts
+2025-09-20 17:08:34,247 - INFO - Monitoring account: elonmusk
+2025-09-20 17:08:39,862 - INFO - Successfully monitored elonmusk: 0 tweets
+2025-09-20 17:08:41,862 - INFO - Monitoring account: sundarpichai
+2025-09-20 17:08:45,647 - INFO - Successfully monitored sundarpichai: 0 tweets
+2025-09-20 17:08:47,648 - INFO - Monitoring account: tim_cook
+2025-09-20 17:08:51,229 - INFO - Successfully monitored tim_cook: 0 tweets
+2025-09-20 17:08:53,230 - INFO - Monitoring account: satyanadella
+2025-09-20 17:08:56,840 - INFO - Successfully monitored satyanadella: 0 tweets
+2025-09-20 17:08:58,841 - INFO - Monitoring account: jeffbezos
+2025-09-20 17:09:03,219 - INFO - Successfully monitored jeffbezos: 0 tweets
+2025-09-20 17:09:05,220 - INFO - Monitoring complete: 5 successful, 0 failed
+2025-09-20 17:10:34,335 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:10:34,336 - INFO - Monitoring account: elonmusk
+2025-09-20 17:10:37,548 - INFO - Successfully monitored elonmusk: 20 tweets
+2025-09-20 17:10:41,606 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 17:10:41,607 - INFO - Monitoring account: tim_cook
+2025-09-20 17:10:44,215 - INFO - Successfully monitored tim_cook: 20 tweets
+2025-09-20 18:39:21,507 - INFO - Initializing with TwitterAPI.io client
+2025-09-20 18:39:21,508 - INFO - Starting monitoring run for 6 accounts
+2025-09-20 18:39:21,508 - INFO - Monitoring account: ytavision
+2025-09-20 18:39:24,239 - INFO - Successfully monitored ytavision: 20 tweets
+2025-09-20 18:39:26,240 - INFO - Monitoring account: tim_cook
+2025-09-20 18:39:28,185 - INFO - Successfully monitored tim_cook: 20 tweets
+2025-09-20 18:39:30,185 - INFO - Monitoring account: sundarpichai
+2025-09-20 18:39:32,727 - INFO - Successfully monitored sundarpichai: 20 tweets
+2025-09-20 18:39:34,728 - INFO - Monitoring account: elonmusk
+2025-09-20 18:39:36,789 - INFO - Successfully monitored elonmusk: 20 tweets
+2025-09-20 18:39:38,790 - INFO - Monitoring account: satyanadella
+2025-09-20 18:39:40,688 - INFO - Successfully monitored satyanadella: 20 tweets
+2025-09-20 18:39:42,689 - INFO - Monitoring account: jeffbezos
+2025-09-20 18:39:44,570 - INFO - Successfully monitored jeffbezos: 20 tweets
+2025-09-20 18:39:46,571 - INFO - Monitoring complete: 6 successful, 0 failed
